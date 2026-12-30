@@ -16,7 +16,7 @@
     "axios": "^1.6.8",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
-    "firebase": "^10.10.0",
+    "firebase": "^13.5.1",
     "localforage": "^1.10.0",
     "lucide-react": "^0.379.0",
     "match-sorter": "^6.3.4",
